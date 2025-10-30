@@ -1,0 +1,13 @@
+targets:
+  $default:
+    builders:
+      injectable_generator:
+        enabled: true
+      json_serializable:
+        enabled: true
+      freezed:
+        enabled: true
+      hive_generator:
+        enabled: true
+
+

@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+# Keep lockfiles as-is
+pubspec.lock -text
+
+# Treat common binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.ttf binary
+*.otf binary
